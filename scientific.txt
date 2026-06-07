@@ -1,0 +1,7 @@
+Calculadora Científica
+
+Funciones agregadas:
+- Potencia
+- Raíz cuadrada
+
+Desarrollado por Willian Reyna Adame
